@@ -47,6 +47,7 @@ cluster-monitor                     run the widget
 cluster-monitor --enable-startup    start at login
 cluster-monitor --disable-startup   stop starting at login
 cluster-monitor --once [HOST...]    print one snapshot and exit
+cluster-monitor --licenses          print the licences
 ```
 
 Settings and the log are in `%APPDATA%\cluster-monitor` (Windows),
@@ -56,4 +57,5 @@ Settings and the log are in `%APPDATA%\cluster-monitor` (Windows),
 ## License
 
 Free to use under the [MIT License](LICENSE). The software comes "as is", without
-warranty, and the author is not liable for any damage from using it.
+warranty, and the author is not liable for any damage from using it. The licences
+of the libraries it is built with are in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
