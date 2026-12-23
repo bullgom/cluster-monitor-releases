@@ -52,3 +52,8 @@ cluster-monitor --once [HOST...]    print one snapshot and exit
 Settings and the log are in `%APPDATA%\cluster-monitor` (Windows),
 `~/.config/cluster-monitor` (Linux) or
 `~/Library/Application Support/cluster-monitor` (macOS).
+
+## License
+
+Free to use under the [MIT License](LICENSE). The software comes "as is", without
+warranty, and the author is not liable for any damage from using it.
